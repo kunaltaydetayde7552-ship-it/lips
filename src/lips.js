@@ -11615,8 +11615,8 @@ var global_env = new Environment({
         Function that returns the slice of the string starting at start and ending
         with end.`),
     // ------------------------------------------------------------------
-    concat: doc('concat', function concat(...args) {
-        args.forEach((arg, i) => typecheck('concat', arg, 'string', i + 1));
+    'string-append': doc('string-append', function string_append(...args) {
+        args.forEach((arg, i) => typecheck('string-append', arg, 'string', i + 1));
         return args.join('');
     }, `(string-append string string2 ...)
 

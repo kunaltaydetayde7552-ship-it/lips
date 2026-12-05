@@ -80,3 +80,12 @@
 
                     (char-ci<? #f #\y #\X)
                     (char-ci>? #f #\c #\Y))))
+
+(test "string-append is primary and concat is an alias"
+  (lambda (t)
+    (t.is (string-append "foo" "bar" "baz") "foobarbaz")
+    (t.is (string-append) "")
+    (t.is (concat "foo" "bar") "foobar")
+    (t.is (eq? concat string-append) #t)
+    (t.is (string=? (substring (help string-append) 0 15) "(string-append ") #t)
+    (t.is (string=? (help concat) (help string-append)) #t)))

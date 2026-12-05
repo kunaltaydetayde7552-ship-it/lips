@@ -13,6 +13,8 @@
 ;; Copyright (C) 2019-2026 Jakub T. Jankiewicz <https://jcubic.pl/me>
 ;; Released under MIT license
 ;; -----------------------------------------------------------------------------
+;; concat is kept as an alias of string-append for backward compatibility
+(define concat string-append)
 (define true #t)
 (define false #f)
 (define NaN +nan.0)

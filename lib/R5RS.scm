@@ -21,7 +21,6 @@
 ;;         (+ 2 (escape 3)))))
 ;;
 ;; -----------------------------------------------------------------------------
-(define string-append concat)
 (define = ==)
 (define remainder %)
 (define expt **)
